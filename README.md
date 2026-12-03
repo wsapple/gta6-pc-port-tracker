@@ -2,7 +2,9 @@
 
 An independent, evidence-based tracker for the status of **Grand Theft Auto VI on PC** — what Rockstar Games has actually announced, what the community has actually recompiled, and what your own hardware would realistically manage.
 
-**Website: [gta6pcport.pro](https://gta6pcport.pro/)**
+**Tracker: [GTA 6 PC Port Tracker](https://gta6pcport.pro/gta-6-pc-port-tracker)**
+
+Site: [gta6pcport.pro](https://gta6pcport.pro/)
 
 ## What it tracks
 
